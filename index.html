@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Проект квартиры</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="lib/pannellum.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Проект квартиры</h1>
+  <nav id="tabs">
+    <button data-tab="tour" class="on">Прогулка</button>
+    <button data-tab="photos">Фото</button>
+    <button data-tab="plans">Потолки</button>
+    <button data-tab="video">Видео</button>
+  </nav>
+</header>
+<main>
+  <section id="tour" class="on">
+    <div id="pano"></div>
+    <div id="rooms"></div>
+    <p class="hint">Водите пальцем или мышкой, чтобы осмотреться. Нажимайте на кружки, чтобы перейти дальше.</p>
+  </section>
+  <section id="photos"><div class="grid"><figure><a href="img/06.jpg" target="_blank"><img loading="lazy" src="img/06.jpg" alt="Квартира вид сверху"></a><figcaption>Квартира вид сверху</figcaption></figure>
+<figure><a href="img/07.jpg" target="_blank"><img loading="lazy" src="img/07.jpg" alt="Кухня вид на окно"></a><figcaption>Кухня вид на окно</figcaption></figure>
+<figure><a href="img/08.jpg" target="_blank"><img loading="lazy" src="img/08.jpg" alt="Кухня вид на гарнитур"></a><figcaption>Кухня вид на гарнитур</figcaption></figure>
+<figure><a href="img/09.jpg" target="_blank"><img loading="lazy" src="img/09.jpg" alt="Кухня потолок"></a><figcaption>Кухня потолок</figcaption></figure>
+<figure><a href="img/10.jpg" target="_blank"><img loading="lazy" src="img/10.jpg" alt="Зал"></a><figcaption>Зал</figcaption></figure>
+<figure><a href="img/11.jpg" target="_blank"><img loading="lazy" src="img/11.jpg" alt="Зал потолок"></a><figcaption>Зал потолок</figcaption></figure>
+<figure><a href="img/12.jpg" target="_blank"><img loading="lazy" src="img/12.jpg" alt="Ванная"></a><figcaption>Ванная</figcaption></figure>
+<figure><a href="img/13.jpg" target="_blank"><img loading="lazy" src="img/13.jpg" alt="Коридор"></a><figcaption>Коридор</figcaption></figure></div></section>
+  <section id="plans"><div class="grid wide"><figure><a href="plans/01.png" target="_blank"><img loading="lazy" src="plans/01.png" alt="Общий план потолков"></a><figcaption>Общий план потолков</figcaption></figure>
+<figure><a href="plans/02.png" target="_blank"><img loading="lazy" src="plans/02.png" alt="Потолок кухня"></a><figcaption>Потолок кухня</figcaption></figure>
+<figure><a href="plans/03.png" target="_blank"><img loading="lazy" src="plans/03.png" alt="Потолок зал"></a><figcaption>Потолок зал</figcaption></figure>
+<figure><a href="plans/04.png" target="_blank"><img loading="lazy" src="plans/04.png" alt="Потолок ванная"></a><figcaption>Потолок ванная</figcaption></figure>
+<figure><a href="plans/05.png" target="_blank"><img loading="lazy" src="plans/05.png" alt="Потолок коридор"></a><figcaption>Потолок коридор</figcaption></figure></div></section>
+  <section id="video">
+    <video controls playsinline preload="metadata" poster="img/poster.jpg" src="tour.mp4"></video>
+    <p><a class="btn" href="tour.mp4" download>Скачать видео</a></p>
+  </section>
+</main>
+<footer>3D-визуализация. Размеры уточняются по замерам.</footer>
+<script src="lib/pannellum.js"></script>
+<script src="scenes.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
