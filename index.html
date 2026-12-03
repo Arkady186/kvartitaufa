@@ -6,7 +6,6 @@
 <meta name="robots" content="noindex,nofollow">
 <title>Проект квартиры</title>
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="lib/pannellum.css">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -21,9 +20,22 @@
 </header>
 <main>
   <section id="tour" class="on">
-    <div id="pano"></div>
+    <div id="stage">
+      <canvas id="view"></canvas>
+      <div id="loading">Загружаю квартиру…</div>
+      <div id="where"></div>
+      <canvas id="map" width="190" height="248"></canvas>
+      <div id="stick"><div id="knob"></div></div>
+      <div id="tools">
+        <button id="auto">Автопрогулка</button>
+        <button id="up">Потолок</button>
+        <button id="sit">Присесть</button>
+        <button id="full">Весь экран</button>
+      </div>
+    </div>
     <div id="rooms"></div>
-    <p class="hint">Водите пальцем или мышкой, чтобы осмотреться. Нажимайте на кружки, чтобы перейти дальше.</p>
+    <p class="hint"><b>Телефон:</b> круг слева внизу — идти и поворачивать, пальцем по экрану — осматриваться, касание пола — подойти туда.<br>
+    <b>Компьютер:</b> W A S D или стрелки — идти, мышкой с зажатой кнопкой — осматриваться, щелчок по полу — подойти.</p>
   </section>
   <section id="photos"><div class="grid"><figure><a href="img/06.jpg" target="_blank"><img loading="lazy" src="img/06.jpg" alt="Квартира вид сверху"></a><figcaption>Квартира вид сверху</figcaption></figure>
 <figure><a href="img/07.jpg" target="_blank"><img loading="lazy" src="img/07.jpg" alt="Кухня вид на окно"></a><figcaption>Кухня вид на окно</figcaption></figure>
@@ -44,8 +56,7 @@
   </section>
 </main>
 <footer>3D-визуализация. Размеры уточняются по замерам.</footer>
-<script src="lib/pannellum.js"></script>
-<script src="scenes.js"></script>
 <script src="app.js"></script>
+<script type="module" src="walk.js"></script>
 </body>
 </html>
